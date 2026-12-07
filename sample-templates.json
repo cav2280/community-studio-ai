@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "sample",
+      "name": "복원 예시",
+      "ratio": "1:1",
+      "theme": "purple",
+      "fit": "cover",
+      "shade": 25,
+      "layers": [
+        {
+          "text": "게임 대회 개최",
+          "size": 92,
+          "x": 50,
+          "y": 48,
+          "color": "#ffffff",
+          "opacity": 100,
+          "align": "center",
+          "outline": false,
+          "shadow": true
+        }
+      ]
+    }
+  ]
+}
